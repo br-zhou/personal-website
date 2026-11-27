@@ -3,7 +3,7 @@ export const WORK_EXPERIENCE = [
     title: "Arista Networks",
     img: "https://cdn.br-zhou.com/site-img/arista_logo.jfif",
     desc: "Software Engineer Intern",
-    timeline: "Summer 2026 & Fall 2025",
+    timeline: "Fall 2025 & Summer 2026",
     location: "Burnaby, BC",
   },
   {
