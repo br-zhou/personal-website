@@ -21,7 +21,7 @@ const Hero = () => {
         <div className={classes["text-container"]}>
           <h1 className={classes.title}>Brian Zhou</h1>
           <p className={classes.description}>
-            Food, Badminton, Learning!
+            Systems, Firmware & Security.
           </p>
         </div>
       </div>
